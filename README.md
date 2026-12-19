@@ -12,7 +12,7 @@ Só entram arquivos já aprovados para publicação. Nenhum código interno, sen
 | `flyseg-materiais/` | Folder e anúncios do Programa Vizinhança Segura (PVS), reel do PVS, uniforme |
 | `odl/` | Olho de Lince (ODL.camera): ficha aprovada, folder do cliente e logo (use `odl/logo/vetor/` nos materiais novos) |
 | `social-odl/` | Posts de lançamento do ODL.camera |
-| `brand/` | Logo da FlySeg Vision |
+| `brand/` | Logo da FlySeg Vision (`flyseg-logo-300.png`: quadrado 300x300, fundo transparente, para o white label do MWL) e o logo do Cinturão Digital em `brand/cinturao-digital/` (SVG, PNG transparente e PNG com fundo escuro) |
 | `arquivo/` | Materiais cancelados, guardados só como histórico |
 
 As versões dos folders estão em `VERSOES.md`.
