@@ -1,11 +1,15 @@
 # Cinturão Digital
 
-MWL white label da FlySeg. Logo original: `cinturao-digital.svg` e as versões 300 px.
+MWL white label da FlySeg. Reestilizado em 21/12/2026. Só estes arquivos valem; as versões antigas foram removidas.
 
-## Com a FlySeg embaixo (21/12/2026)
+## Para a tela de Personalização do MWL
 
-Quadrado 1200×1200, montado com o logo do Cinturão e o logo da FlySeg (`../flyseg-logo.png`), sem redesenho, separados por uma linha dourada.
+- `cinturao-icone-app-1024.png`: ícone do aplicativo (PWA). 1024×1024, fundo branco sem transparência, símbolo dentro dos 80% centrais.
+- `cinturao-logo-modo-claro.png`: logo para o tema claro. 1860×450, fundo transparente, texto em grafite.
+- `cinturao-logo-modo-escuro.png`: logo para o tema escuro. 1860×450, fundo transparente, texto em branco.
 
-- `cinturao-flyseg-1200-fundo-escuro.png`: com o fundo escuro e cantos arredondados (ícone, tela de entrada).
-- `cinturao-flyseg-1200-transparente-para-fundo-escuro.png`: transparente, com "CINTURÃO" e o telhado em branco.
-- `cinturao-flyseg-1200-transparente-para-fundo-claro.png`: transparente, com "CINTURÃO" e o telhado em grafite (#11161b) e "DIGITAL" em dourado escuro.
+## Para a landing page (cinturao.digital)
+
+- `cinturao-logo-animado-fundo-escuro.svg` e `cinturao-logo-animado-fundo-claro.svg`: logo animado em SVG (sem JavaScript). O anel se desenha, as oito câmeras acendem, a casa sobe, o nome entra e depois uma luz faz a ronda pelo anel e o olho da câmera pisca, em repetição. Respeita "reduzir movimento" do aparelho. Use com `<img src="...svg">` ou embutido no HTML.
+
+Cores: vermelho #ff4148 → #b3151b, dourado #f6dc8f → #b8892c, grafite #11161b. Fonte: Inter Display (Black e Bold).
