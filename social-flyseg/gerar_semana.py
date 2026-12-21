@@ -169,10 +169,10 @@ def video(d, n, semente, seg=4.4, tr=0.5):
     ins, filt = [], []
     for i in range(1, n + 1):
         ins += ["-loop", "1", "-t", str(seg), "-framerate", "30", "-i", str(d / f"reel{i}.jpg")]
-    # trilha instrumental original (brand/gerar_trilha.py), semente diferente por post
+    # trilha instrumental original (social-flyseg/trilha.py), semente diferente por post
     total = seg * n - tr * (n - 1)
     wav = d / "trilha.wav"
-    subprocess.run([sys.executable, str(AQUI.parent / "brand" / "gerar_trilha.py"), str(wav), f"{total:.2f}", str(semente)], check=True)
+    subprocess.run([sys.executable, str(AQUI / "trilha.py"), str(wav), f"{total:.2f}", str(semente)], check=True)
     ins += ["-i", str(wav)]
     filt.append(f"[{n}:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100[aud]")
     for i in range(n):
