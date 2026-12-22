@@ -5,6 +5,7 @@ MWL white label da FlySeg. Reestilizado em 21/12/2026. Só estes arquivos valem;
 ## Para a tela de Personalização do MWL
 
 - `cinturao-icone-app-1024.png`: ícone do aplicativo (PWA). 1024×1024, fundo branco sem transparência, símbolo dentro dos 80% centrais.
+- `cinturao-icone-app-1024-fundo-escuro.png`: o mesmo ícone em fundo escuro (#0f1419), com o telhado branco. Para redes sociais, apresentações e materiais escuros; no MWL, o ícone do PWA continua o de fundo branco.
 - `cinturao-logo-modo-claro.png`: logo para o tema claro. 1684×500, fundo transparente, texto em grafite, sem a FlySeg (versão compacta, para ler bem no menu e na barra do topo).
 - `cinturao-logo-modo-escuro.png`: logo para o tema escuro. 1684×500, fundo transparente, texto em branco, sem a FlySeg.
 
