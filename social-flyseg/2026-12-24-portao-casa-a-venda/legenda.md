@@ -11,7 +11,7 @@ Na sua rua:
 2. Câmera na fachada, com sirene e luz que chamam atenção.
 3. Furtaram? Registre o boletim de ocorrência e guarde as imagens.
 
-Como a FlySeg ajuda: ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação; e o MWL.camera, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
+Como a FlySeg ajuda: ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
 
 Fale com a gente pelo direct.
 
@@ -44,7 +44,7 @@ Na sua rua:
 2. Câmera na fachada, com sirene e luz que chamam atenção.
 3. Furtaram? Registre o boletim de ocorrência e guarde as imagens.
 
-Como a FlySeg ajuda: ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação; e o MWL.camera, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
+Como a FlySeg ajuda: ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
 
 Fale com a gente por mensagem.
 
@@ -73,7 +73,7 @@ Na sua rua:
 2. Câmera na fachada, com sirene e luz que chamam atenção.
 3. Furtaram? Registre o boletim de ocorrência e guarde as imagens.
 
-Como a FlySeg ajuda: ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação; e o MWL.camera, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
+Como a FlySeg ajuda: ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
 
 Fale com a gente pelo WhatsApp (11) 4283-7330 ou em flyseg.vision
 
