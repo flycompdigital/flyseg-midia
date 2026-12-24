@@ -10,7 +10,11 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 ## Modelos
 - **Pole:** coluna de aço com quatro câmeras e visão de 360°. A cor amarela vem do Fusca 77 amarelo Java do pai do MMP.
 - **Box:** modelo de fachada com duas câmeras e visão de 180°.
-- **Eye:** uma câmera olho de peixe (fisheye) no meio da fachada, na parte superior do portão. Instalação simplificada: um cabo de rede vindo do roteador e tomada comum de 127V ou 220V, inclusive na versão com nobreak. Não tem sirene, giroflex nem LED (não tem gateway nem módulo relé SR-201). Tem áudio. Bateria só pela versão que acompanha nobreak.
+- **Eye** (família de uma câmera só, acima do portão ou na entrada, sem sirene, giroflex nem LED), em três versões (24/12/2026):
+  - **Eye Fish:** a câmera olho de peixe (fisheye) no meio da fachada, na parte superior do portão, para ver a frente toda. Instalação simplificada: um cabo de rede vindo do roteador e tomada comum de 127V ou 220V, inclusive na versão com nobreak. Não tem sirene, giroflex nem LED (não tem gateway nem módulo relé SR-201). Tem áudio. Bateria só pela versão que acompanha nobreak.
+  - **Eye Face:** câmera de frente para quem entra (porta ou portaria), para reconhecer rostos; é a câmera indicada para a Presença.
+  - **Eye Plate:** câmera para ler placas de veículos (entrada da garagem ou de frente para a rua); serve às Detecções IA.
+  - Ficha técnica do Eye Face e do Eye Plate (câmera, alimentação, áudio, bateria): a confirmar pelo MMP. Até lá, o material só diz o que cada um faz e onde fica.
 - Sirene, giroflex, LED e a bateria de 1h20 valem para o Pole e o Box.
 
 ## Equipamento
@@ -45,6 +49,7 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - QR Code no totem para achar o coletor mais próximo.
 
 ## Modelo comercial
+- **Eye Face e Eye Plate:** vendidos avulsos ou junto com os adicionais de IA (Presença e Detecções), como na primeira venda (Seguros MM). Locação e venda, para cliente final e para integrador, **sob orçamento** até o MMP definir os valores.
 - **Cliente final da FlySeg:** o equipamento fica em comodato.
 - **Integrador white label:** compra o equipamento, com garantia legal.
 - **Kit do integrador:** o ODL sai com os adesivos ODL.camera ou com a marca do integrador. Para a marca própria, o integrador envia a arte dos adesivos, a cor do totem, o WhatsApp de atendimento e o site dele.
