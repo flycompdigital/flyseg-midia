@@ -11,7 +11,7 @@ No seu condomínio:
 2. Câmeras nas escadas, nos corredores e no elevador.
 3. Algo estranho? Ligue 190 e guarde as imagens.
 
-Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, coloridas também à noite, para escadas, corredores e acessos, com gravadores e nobreaks; e o MWL.camera, em que o condomínio compartilha câmeras com os vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que o condomínio já tem, integradas ao MWL.camera pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
+Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, coloridas também à noite, para escadas, corredores e acessos, com gravadores e nobreaks; e o Cinturão Digital, em que o condomínio compartilha câmeras com os vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que o condomínio já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
 
 Fale com a gente pelo direct.
 
@@ -44,7 +44,7 @@ No seu condomínio:
 2. Câmeras nas escadas, nos corredores e no elevador.
 3. Algo estranho? Ligue 190 e guarde as imagens.
 
-Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, coloridas também à noite, para escadas, corredores e acessos, com gravadores e nobreaks; e o MWL.camera, em que o condomínio compartilha câmeras com os vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que o condomínio já tem, integradas ao MWL.camera pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
+Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, coloridas também à noite, para escadas, corredores e acessos, com gravadores e nobreaks; e o Cinturão Digital, em que o condomínio compartilha câmeras com os vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que o condomínio já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
 
 Fale com a gente por mensagem.
 
@@ -73,7 +73,7 @@ No seu condomínio:
 2. Câmeras nas escadas, nos corredores e no elevador.
 3. Algo estranho? Ligue 190 e guarde as imagens.
 
-Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, coloridas também à noite, para escadas, corredores e acessos, com gravadores e nobreaks; e o MWL.camera, em que o condomínio compartilha câmeras com os vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que o condomínio já tem, integradas ao MWL.camera pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
+Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, coloridas também à noite, para escadas, corredores e acessos, com gravadores e nobreaks; e o Cinturão Digital, em que o condomínio compartilha câmeras com os vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que o condomínio já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
 
 Fale com a gente pelo WhatsApp (11) 4283-7330 ou em flyseg.vision
 
