@@ -1,0 +1,80 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@page{size:A4;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:210mm;height:297mm}
+body{font-family:Inter,sans-serif;background:#11161b;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;position:relative;overflow:hidden}
+:root{--ouro:#e9c260;--verm:#d2232a;--card:#161d24;--borda:#26303a;--cinza:#c9d0d7}
+.top{padding:9mm 14mm 0;display:flex;justify-content:space-between;align-items:center}
+.top img{height:15mm}.top span{font-size:7.5pt;font-weight:800;letter-spacing:1.6px;color:var(--ouro);text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1fr 66mm;gap:7mm;padding:7mm 14mm 0;align-items:center}
+.selo{display:inline-block;background:var(--verm);color:#fff;font-size:7.5pt;font-weight:900;letter-spacing:1.4px;padding:1.4mm 3.2mm;border-radius:1.5mm;text-transform:uppercase}
+h1{font-family:'Inter Display',Inter;font-size:29pt;font-weight:900;line-height:1.02;letter-spacing:-.4px;margin-top:3.5mm}h1 b{color:var(--ouro)}
+.sub{margin-top:3.5mm;font-size:10pt;line-height:1.5;color:var(--cinza)}
+.foto{width:66mm;border-radius:4mm;border:1px solid var(--borda)}
+.body{padding:5mm 14mm 0}
+h2{font-family:'Inter Display',Inter;font-size:12pt;font-weight:900;margin:4.5mm 0 2.5mm;letter-spacing:.2px}h2 b{color:var(--ouro)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}
+.p{background:var(--card);border:1px solid var(--borda);border-radius:3.5mm;padding:3.2mm}
+.n{width:6.5mm;height:6.5mm;border-radius:50%;background:var(--ouro);color:#11161b;font-weight:900;font-size:9pt;display:grid;place-items:center}
+.p h3{font-size:10pt;margin:2mm 0 1mm}.p p{font-size:8.4pt;line-height:1.4;color:var(--cinza)}
+.bens{display:grid;grid-template-columns:1fr 1fr;gap:2.6mm}
+.r{display:flex;gap:2.6mm;background:var(--card);border:1px solid var(--borda);border-left:1.3mm solid var(--ouro);border-radius:3mm;padding:2.6mm 3mm}
+.r i{font-style:normal;font-size:12pt;line-height:1}.r b{font-size:9.2pt;display:block}.r span{font-size:8.2pt;color:var(--cinza);line-height:1.38}
+.linha{display:grid;grid-template-columns:1.25fr 1fr;gap:3mm;margin-top:3mm}
+.preco{background:#1d1a10;border:1px solid #6b5a2a;border-radius:3.5mm;padding:3mm 4mm}
+.preco small{display:block;font-size:8pt;color:var(--cinza)}.preco strong{display:block;font-size:17pt;font-weight:900;color:var(--ouro);margin:.6mm 0}.preco em{font-style:normal;font-size:7.8pt;color:var(--cinza)}
+.psp{background:var(--card);border:1px solid var(--borda);border-radius:3.5mm;padding:3mm 4mm}.psp b{display:block;font-size:9pt;color:var(--ouro);margin-bottom:.8mm}.psp span{font-size:8pt;color:var(--cinza);line-height:1.38}
+.ia{display:grid;grid-template-columns:repeat(3,1fr);gap:2.6mm}.ia div{background:var(--card);border:1px solid var(--borda);border-radius:3mm;padding:2.4mm 3mm}.ia b{display:block;font-size:9pt}.ia span{font-size:8pt;color:var(--cinza);line-height:1.36}
+.cta{margin:5mm 14mm 0;background:#fff;color:#11161b;border-radius:4mm;padding:3.5mm 5mm;display:flex;gap:5mm;align-items:center}
+.cta img{width:24mm;height:24mm}.cta h2{margin:0 0 1.2mm;font-size:13.5pt;color:#11161b}.cta p{font-size:9pt;line-height:1.45;color:#333}.cta p b{color:var(--verm)}
+.l190{margin:3mm 14mm 0;background:#1a0d12;border:1px solid #5a1f29;border-radius:3mm;padding:2.4mm 5mm;font-size:9pt;display:flex;justify-content:space-between;align-items:center;color:var(--cinza)}.l190 b{color:#ff4d5e;font-size:12pt;letter-spacing:.5px}
+.foot{margin:2.6mm 14mm 0;font-size:7pt;color:#8d99ad;display:flex;justify-content:space-between;align-items:center;gap:4mm}
+.foot .apep{display:flex;align-items:center;gap:2mm}.foot img{height:6mm}
+/* ajuste para caber numa página */
+.top{padding-top:7mm}.hero{grid-template-columns:1fr 52mm;padding-top:5mm;gap:6mm}.foto{width:52mm}h1{font-size:25pt}.sub{font-size:9.4pt;margin-top:2.6mm}
+.body{padding-top:2mm}h2{margin:3.6mm 0 2mm;font-size:11.5pt}.p{padding:2.6mm 3mm}.p h3{margin:1.6mm 0 .8mm;font-size:9.6pt}.p p{font-size:8pt}
+.bens{grid-template-columns:repeat(3,1fr);gap:2.2mm}.r{padding:2.2mm 2.6mm;flex-direction:column;gap:1mm}.r b{font-size:8.8pt}.r span{font-size:7.8pt}
+.linha{margin-top:2.4mm}.preco{padding:2.4mm 3.6mm}.preco strong{font-size:15pt}.psp{padding:2.4mm 3.6mm}
+.ia div{padding:2mm 2.6mm}.ia span{font-size:7.8pt}
+.cta{margin-top:3.6mm;padding:3mm 5mm}.cta img{width:21mm;height:21mm}.cta h2{font-size:12.5pt}.cta p{font-size:8.6pt}
+.l190{margin-top:2.4mm;padding:2mm 5mm}.foot{margin-top:2mm}
+.foto{height:42mm;object-fit:cover}.r{display:block}.r i{float:left;font-size:9pt;margin-right:1.4mm}.r b{margin-bottom:.4mm}.p p,.r span,.ia span,.psp span{line-height:1.32}
+/* versão do material: mude só aqui e gere o PDF de novo */
+.versao::after{content:"v1 · 24/12/2026"}.versao{white-space:nowrap}
+</style></head><body>
+<div class="top"><img src="logo-cint.png" alt="Cinturão Digital · FlySeg Vision"><span>Segurança colaborativa</span></div>
+<div class="hero"><div>
+<span class="selo">Para moradores, comércios e condomínios</span>
+<h1>As câmeras da rua <b>juntas</b> no seu celular</h1>
+<p class="sub">O Cinturão Digital é a plataforma da FlySeg Vision em que vizinhos compartilham câmeras num raio de 500 metros: ao vivo, gravação e ocorrências pelo celular e pelo computador.</p>
+</div><img class="foto" src="photo-500m.png" alt=""></div>
+<div class="body">
+<h2>Como <b>funciona</b></h2>
+<div class="passos">
+<div class="p"><div class="n">1</div><h3>A FlySeg conecta</h3><p>As câmeras que você já tem entram na rede, se forem compatíveis. O que faltar, a FlySeg instala, inclusive o totem Olho de Lince.</p></div>
+<div class="p"><div class="n">2</div><h3>Os vizinhos compartilham</h3><p>Cada um vê as câmeras compartilhadas num raio de 500 m do seu endereço e decide se compartilha a sua.</p></div>
+<div class="p"><div class="n">3</div><h3>A ocorrência com quem cuida</h3><p>Registrada com a gravação, fica com você, com a FlySeg e com as forças de segurança da região que aderirem.</p></div>
+</div>
+<h2>O que você tem <b>na mão</b></h2>
+<div class="bens">
+<div class="r"><i>📹</i><div><b>Ao vivo e gravado</b><span>Pelo celular ou pelo computador, com a linha do tempo da gravação.</span></div></div>
+<div class="r"><i>🧩</i><div><b>Várias câmeras numa tela</b><span>As suas e as que os vizinhos compartilham, no mapa ou em mosaico.</span></div></div>
+<div class="r"><i>🚨</i><div><b>Botão de emergência no app</b><span>Registra a ocorrência com o vídeo de 30 s antes e 30 s depois do alerta.</span></div></div>
+<div class="r"><i>🗼</i><div><b>Totem Olho de Lince</b><span>Pole, Box ou Eye. No Pole e no Box, sirene e giroflex acionados pelo app.</span></div></div>
+<div class="r"><i>🔒</i><div><b>As imagens não são públicas</b><span>As ocorrências não vão para a rua: só para você, a FlySeg e as forças de segurança.</span></div></div>
+<div class="r"><i>🚓</i><div><b>Painel das forças de segurança</b><span>Sem custo para as polícias e a Guarda Civil da região que aderirem.</span></div></div>
+</div>
+<div class="linha">
+<div class="preco"><small>1 câmera gravada e acesso à rede de 500 m, a partir de</small><strong>R$ 39,90 por mês</strong><em>Plano de 1 dia de gravação. Equipamentos e instalação com orçamento sem compromisso.</em></div>
+<div class="psp"><b>Programas de segurança pública</b><span>Possibilidade de integração com o Muralha Paulista, o Smart Sampa e programas de outras cidades e estados.</span></div>
+</div>
+<h2>Adicionais de <b>inteligência artificial</b></h2>
+<div class="ia">
+<div><b>🔎 Detecções IA</b><span>Placas, rostos, pessoas e veículos marcados na gravação, com busca por placa.</span></div>
+<div><b>🔔 Detecções + Alertas</b><span>Tudo das Detecções e um aviso no seu celular na hora.</span></div>
+<div><b>🧑‍💼 Presença</b><span>Reconhecimento facial na entrada, com relatório mês a mês. Veja o folder da Presença.</span></div>
+</div>
+</div>
+<div class="cta"><img src="qr.svg" alt=""><div><h2>Leve o Cinturão Digital para a sua rua</h2><p>Aponte a câmera para o código ou acesse <b>cinturao.digital</b>. WhatsApp <b>(11) 4283-7330</b>. Orçamento sem compromisso; a IA é um adicional do plano.</p></div></div>
+<div class="l190"><span>Em caso de suspeita ou emergência:</span><b>LIGUE 190</b></div>
+<div class="foot"><span class="apep"><img src="apep-selo.png" alt="">Parte do lucro do Cinturão Digital e do Olho de Lince é doada à APEP Brasil.</span><span>Cinturão Digital · FlySeg Vision, uma empresa do Ecossistema FlyGroup · <span class="versao"></span></span></div>
+</body></html>
