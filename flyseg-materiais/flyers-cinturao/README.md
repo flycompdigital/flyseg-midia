@@ -1,0 +1,6 @@
+# Flyers do Cinturão Digital FlySeg (A6, frente e verso)
+
+- `Flyer2-Vizinhanca-Segura-A6.pdf`: Programa Vizinhança Segura. QR `cinturao.digital/flyer2`.
+- `Flyer3-Presenca-A6.pdf`: Presença (reconhecimento facial na entrada). QR `cinturao.digital/flyer3`, que leva a cinturao.digital/presenca.
+- Arquivos para a gráfica: 105 × 148 mm, 2 páginas cada (frente e verso), sem sangria. Contato: WhatsApp (11) 4283-7330.
+- `fonte/`: os lados como estão no canvas do Claude Design, as imagens e o gerador do PDF. Rode de dentro de `fonte/`: `python3 dc2pdf.py saida.pdf mapa.json flyer2-frente.dc.html flyer2-verso.dc.html`.
