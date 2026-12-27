@@ -15,6 +15,9 @@ Só entram arquivos já aprovados para publicação. Nenhum código interno, sen
 | `brand/` | Logo da FlySeg Vision (`flyseg-logo-300.png`: quadrado 300x300, fundo transparente, para o white label do MWL) e o Cinturão Digital em `brand/cinturao-digital/` (ícone do app, logos para modo claro e escuro e logo animado da LP; ver o LEIAME) |
 | `arquivo/` | Materiais cancelados, guardados só como histórico |
 
+## Nos posts
+- Quando falar do ODL.camera, chame de **Totem Olho de Lince**. Quando o post levar endereço, use o domínio **ODL.camera**.
+
 As versões dos folders estão em `VERSOES.md`.
 
 Os materiais da FlyComp Digital e do MWL.camera ficam no [flycomp-midia](https://github.com/flycompdigital/flycomp-midia); os da APEP Brasil, no [apep-midia](https://github.com/flycompdigital/apep-midia).
