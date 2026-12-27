@@ -1,0 +1,39 @@
+ROTEIRO — CINTURÃO DIGITAL | FLYSEG VISION | VÍDEO DA PÁGINA cinturao.digital | v1 · 27/12/2026 (rascunho para aprovação)
+
+Substitui, na página de conversão, o vídeo do Vizinhança Segura (v2, 05/12), que fala da "plataforma MWL".
+Formato: vertical 9:16 · cerca de 40 segundos · português do Brasil
+Apresentador: Avatar 6, visual de terno preto ("MVP in the office"), voz em português do Brasil, tom seguro e próximo, sem medo nem alarme
+Estilo: só o avatar falando do começo ao fim, com legendas do HeyGen. Sem telas inseridas, sem B-roll e sem música no meio.
+Onde fica: no topo da página, tocando sem som até a pessoa ativar; por isso a primeira frase também aparece escrita na legenda.
+
+GLOSSÁRIO DE PRONÚNCIA:
+FlySeg = Flai Ség
+FlySeg Vision = Flai Ség Vísion
+
+CENA 1 — GANCHO | 0–4s
+NARRAÇÃO: O ladrão escolhe a rua onde ninguém está olhando.
+
+CENA 2 — O QUE É | 4–11s
+NARRAÇÃO: No Cinturão Digital da FlySeg, as câmeras de moradores, comércios e condomínios viram uma rede, num raio de quinhentos metros.
+
+CENA 3 — APROVEITA O QUE JÁ EXISTE | 11–17s
+NARRAÇÃO: As câmeras que vocês já têm podem entrar. E cada um acompanha pelo aplicativo, ao vivo e gravado.
+
+CENA 4 — BOTÃO DE EMERGÊNCIA E TOTEM | 17–25s
+NARRAÇÃO: No aplicativo, o botão de emergência registra a ocorrência com o vídeo. Com o Totem Olho de Lince, ele liga também a sirene e o giroflex.
+
+CENA 5 — PRIVACIDADE | 25–30s
+NARRAÇÃO: E as imagens não são públicas: a ocorrência vai para você, não para a rua inteira.
+
+CENA 6 — COMO ENTRAR | 30–36s
+NARRAÇÃO: Reúna os vizinhos. A FlySeg avalia sem compromisso, e a sua rua recebe a placa Vizinhança Segura.
+
+CENA 7 — CHAMADA | 36–40s
+NARRAÇÃO: Preencha aqui embaixo e continue a conversa pelo WhatsApp.
+
+O QUE NÃO DIZER (lei de segurança privada e regras da FlySeg):
+- Monitoramento, central, vigilância 24 horas, cyber/cibersegurança, botão de pânico.
+- "Plataforma MWL", "MWL.camera" ou "ODL.camera" na fala: o nome é Cinturão Digital e Totem Olho de Lince. Nunca "poste".
+- Preço (fica escrito na página, que muda mais fácil que o vídeo).
+- Promessa de evitar crimes ou "100% seguro".
+- Sirene e giroflex só com o Totem Olho de Lince (modelos Pole e Box); o botão de emergência funciona em qualquer câmera ligada.
