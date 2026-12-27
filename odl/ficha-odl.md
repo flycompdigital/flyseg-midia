@@ -34,8 +34,8 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - Pole e Box: as imagens trafegam por VPN com criptografia. Eye: envia as imagens direto à plataforma (RTMP, sem criptografia). Nenhum modelo exige abrir portas ou expõe a rede do cliente.
 
 ## Emergência
-- Pelo app, o cliente aciona remotamente a sirene e o giroflex.
-- O acionamento abre uma ocorrência no painel do MWL. A ocorrência entra no painel com o vídeo de 30 segundos antes e 30 segundos depois do alerta, e as polícias e a guarda cadastradas nesse painel veem esse vídeo.
+- O botão de emergência do app funciona em qualquer câmera ligada ao MWL (Cinturão Digital): abre uma ocorrência no painel.
+- No Pole e no Box, o mesmo botão aciona também, remotamente, a sirene e o giroflex do totem (o Eye não tem sirene nem giroflex). A ocorrência entra no painel com o vídeo de 30 segundos antes e 30 segundos depois do alerta, e as polícias e a guarda cadastradas nesse painel veem esse vídeo.
 
 ## Comunidade
 - O QR Code no totem permite pedir imagens de um evento. Para isso, a pessoa precisa assinar o plano de acesso ao MWL.
