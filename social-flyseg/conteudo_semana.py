@@ -1,4 +1,5 @@
 # Conteúdo dos posts da semana (FlySeg Vision). Lido por gerar_semana.py.
+# Nos posts, o ODL.camera se chama "Totem Olho de Lince" (regra do README); o domínio ODL.camera só como endereço.
 # Cada post: pasta, fonte, semente da trilha, slides do carrossel, resumo, story e telas do reel.
 # Lote de 30/12/2026 a 04/01/2027 (semana de Ano-Novo).
 
@@ -23,10 +24,10 @@ POSTS = [
   ],
   "flyseg": [
     "Venda, instalação e <y>manutenção</y> de câmeras Full HD, gravadores e nobreaks.",
-    "<y>ODL.camera Box</y> na fachada: 2 câmeras, sirene e giroflex.",
+    "<y>Totem Olho de Lince Box</y> na fachada: 2 câmeras, sirene e giroflex.",
     "<y>Cinturão Digital</y>: as câmeras da rua compartilhadas entre vizinhos, num raio de 500&nbsp;m.",
   ],
-  "flyseg_curto": ["Câmeras Full HD com manutenção", "ODL.camera Box na fachada", "Câmeras da rua no Cinturão Digital"],
+  "flyseg_curto": ["Câmeras Full HD com manutenção", "Totem Olho de Lince Box na fachada", "Câmeras da rua no Cinturão Digital"],
   "extra": EXTRA,
   "cta_titulo": "A loja toda <y>à vista.</y>",
   "cta_sub": "Câmeras novas ou as que a loja já tem, integradas ao Cinturão Digital pela FlySeg.",
@@ -34,7 +35,7 @@ POSTS = [
     "Duas vezes na mesma semana: fim de ano é loja cheia, e as câmeras certas mostram quem levou e como",
     "O que aconteceu: uma loja de cosméticos no Centro de Santo André teve produtos furtados duas vezes em menos de uma semana; as câmeras registraram as duas ações",
     "Na sua loja: câmeras na porta, nos corredores e no caixa, gravação guardada com nobreak e, se furtarem, registre o boletim e guarde as imagens",
-    "Como a FlySeg ajuda: câmeras Full HD com manutenção, ODL.camera Box na fachada e Cinturão Digital",
+    "Como a FlySeg ajuda: câmeras Full HD com manutenção, Totem Olho de Lince Box na fachada e Cinturão Digital",
     "A loja toda à vista. WhatsApp (11) 4283-7330 ou flyseg.vision",
   ],
  },
@@ -55,11 +56,11 @@ POSTS = [
     "Viu algo estranho? Ligue 190. Não enfrente.",
   ],
   "flyseg": [
-    "<y>ODL.camera Eye</y>: câmera olho de peixe no alto do portão, com áudio.",
+    "<y>Totem Olho de Lince Eye</y>: câmera olho de peixe no alto do portão, com áudio.",
     "Câmeras Full HD que filmam <y>colorido à noite</y>, com <y>7 dias de gravação</y> e nobreak opcional.",
     "<y>Cinturão Digital</y>: os vizinhos compartilham câmeras num raio de 500&nbsp;m, ao vivo e gravadas.",
   ],
-  "flyseg_curto": ["ODL.camera Eye no alto do portão", "Coloridas à noite, 7 dias de gravação", "Vizinhos juntos no Cinturão Digital"],
+  "flyseg_curto": ["Totem Olho de Lince Eye no alto do portão", "Coloridas à noite, 7 dias de gravação", "Vizinhos juntos no Cinturão Digital"],
   "extra": EXTRA,
   "cta_titulo": "A rua cuida <y>de quem viajou.</y>",
   "cta_sub": "Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.",
@@ -67,7 +68,7 @@ POSTS = [
     "Viajou? A casa ficou sozinha: nas férias, quem fica de olho é a câmera e o vizinho",
     "O que aconteceu: em Lucas do Rio Verde, Mato Grosso, uma casa foi invadida no fim de semana do Natal enquanto a moradora viajava",
     "Antes de viajar: avise um vizinho de confiança, deixe as câmeras gravando com nobreak e, se vir algo estranho, ligue 190",
-    "Como a FlySeg ajuda: ODL.camera Eye, câmeras coloridas à noite com 7 dias de gravação e Cinturão Digital",
+    "Como a FlySeg ajuda: Totem Olho de Lince Eye, câmeras coloridas à noite com 7 dias de gravação e Cinturão Digital",
     "A rua cuida de quem viajou: conecte a sua rua ao Programa Vizinhança Segura. WhatsApp (11) 4283-7330 ou flyseg.vision",
   ],
  },

@@ -11,7 +11,7 @@ Na sua loja:
 2. Gravação guardada por dias, com nobreak.
 3. Furtaram? Registre o boletim e guarde as imagens.
 
-Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, gravadores e nobreaks; ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que a loja já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
+Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, gravadores e nobreaks; Totem Olho de Lince Box na fachada, com 2 câmeras, sirene e giroflex; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que a loja já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
 
 Fale com a gente pelo direct.
 
@@ -44,7 +44,7 @@ Na sua loja:
 2. Gravação guardada por dias, com nobreak.
 3. Furtaram? Registre o boletim e guarde as imagens.
 
-Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, gravadores e nobreaks; ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que a loja já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
+Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, gravadores e nobreaks; Totem Olho de Lince Box na fachada, com 2 câmeras, sirene e giroflex; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que a loja já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
 
 Fale com a gente por mensagem.
 
@@ -73,7 +73,7 @@ Na sua loja:
 2. Gravação guardada por dias, com nobreak.
 3. Furtaram? Registre o boletim e guarde as imagens.
 
-Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, gravadores e nobreaks; ODL.camera Box na fachada, com 2 câmeras, sirene e giroflex; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que a loja já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
+Como a FlySeg ajuda: venda, instalação e manutenção de câmeras Full HD, gravadores e nobreaks; Totem Olho de Lince Box na fachada, com 2 câmeras, sirene e giroflex; e o Cinturão Digital, em que as câmeras da rua são compartilhadas entre vizinhos num raio de 500 m, ao vivo e gravadas. Câmeras novas ou as que a loja já tem, integradas ao Cinturão Digital pela FlySeg. Possibilidade de integração com o Muralha Paulista e o Smart Sampa.
 
 Fale com a gente pelo WhatsApp (11) 4283-7330 ou em flyseg.vision
 

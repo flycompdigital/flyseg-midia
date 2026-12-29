@@ -11,7 +11,7 @@ Antes de viajar:
 2. Câmeras gravando, com nobreak se faltar energia.
 3. Viu algo estranho? Ligue 190. Não enfrente.
 
-Como a FlySeg ajuda: ODL.camera Eye, uma câmera olho de peixe no alto do portão, com áudio; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação e nobreak opcional; e o Cinturão Digital, em que os vizinhos compartilham câmeras num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
+Como a FlySeg ajuda: Totem Olho de Lince Eye, uma câmera olho de peixe no alto do portão, com áudio; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação e nobreak opcional; e o Cinturão Digital, em que os vizinhos compartilham câmeras num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
 
 Fale com a gente pelo direct.
 
@@ -44,7 +44,7 @@ Antes de viajar:
 2. Câmeras gravando, com nobreak se faltar energia.
 3. Viu algo estranho? Ligue 190. Não enfrente.
 
-Como a FlySeg ajuda: ODL.camera Eye, uma câmera olho de peixe no alto do portão, com áudio; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação e nobreak opcional; e o Cinturão Digital, em que os vizinhos compartilham câmeras num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
+Como a FlySeg ajuda: Totem Olho de Lince Eye, uma câmera olho de peixe no alto do portão, com áudio; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação e nobreak opcional; e o Cinturão Digital, em que os vizinhos compartilham câmeras num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
 
 Fale com a gente por mensagem.
 
@@ -73,7 +73,7 @@ Antes de viajar:
 2. Câmeras gravando, com nobreak se faltar energia.
 3. Viu algo estranho? Ligue 190. Não enfrente.
 
-Como a FlySeg ajuda: ODL.camera Eye, uma câmera olho de peixe no alto do portão, com áudio; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação e nobreak opcional; e o Cinturão Digital, em que os vizinhos compartilham câmeras num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
+Como a FlySeg ajuda: Totem Olho de Lince Eye, uma câmera olho de peixe no alto do portão, com áudio; câmeras Full HD que filmam colorido à noite, com 7 dias de gravação e nobreak opcional; e o Cinturão Digital, em que os vizinhos compartilham câmeras num raio de 500 m, ao vivo e gravadas. Possibilidade de integração com o Muralha Paulista e o Smart Sampa. Reúna os vizinhos, chame a FlySeg e conecte a sua rua ao Programa Vizinhança Segura.
 
 Fale com a gente pelo WhatsApp (11) 4283-7330 ou em flyseg.vision
 
