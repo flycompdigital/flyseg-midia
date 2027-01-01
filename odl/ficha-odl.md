@@ -18,7 +18,7 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - Sirene, giroflex, LED e a bateria de 1h20 valem para o Pole e o Box.
 
 ## Equipamento
-- Câmeras Full HD que filmam colorido à noite (quatro no Pole, duas no Box).
+- Câmeras Full HD; filmam colorido à noite três das quatro câmeras do Pole e as duas do Box.
 - Gravação de 7 dias.
 - Sirene de cerca de 120 dB e giroflex sempre integrados.
 - Luz LED que acende sozinha à noite.
@@ -45,8 +45,8 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - Esse texto fica num bloco separado do painel das forças.
 
 ## Exclusivo da FlySeg (fora do white label)
-- Coletor de pilhas e baterias de uso doméstico, opcional: o cliente se compromete a levar o conteúdo ao ponto de entrega mais próximo sempre que precisar. A FlySeg não recolhe nem transporta. A Green Eletron não é citada enquanto a parceria não estiver assinada.
-- QR Code no totem para achar o coletor mais próximo.
+- Coletor de pilhas e baterias de uso doméstico, opcional e só no Pole: o cliente se compromete a levar o conteúdo ao ponto de entrega mais próximo sempre que precisar. A FlySeg não recolhe nem transporta. A Green Eletron não é citada enquanto a parceria não estiver assinada.
+- QR Code no Pole para achar o ponto de entrega mais próximo.
 
 ## Modelo comercial
 - **Eye Face e Eye Plate:** vendidos avulsos ou junto com os adicionais de IA (Presença e Detecções), como na primeira venda (Seguros MM). Locação e venda, para cliente final e para integrador, **sob orçamento** até o MMP definir os valores.
